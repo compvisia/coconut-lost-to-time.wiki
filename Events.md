@@ -1,14 +1,12 @@
-# Events
-
 Events are meant to make communitating through classes easier.
 
 We use the [Observer pattern](https://en.wikipedia.org/wiki/Observer_pattern) meaning you listen when an event is called.
 
 [Learn about events here (Event Wikipedia)](https://en.wikipedia.org/wiki/Event_(computing))
 
-## Listening to events
+# Listening to events
 
-### Implementing Listener
+## Implementing Listener
 
 To start listen to events you need to implementing the Listener interface
 
@@ -20,7 +18,7 @@ public class Example implements Listener {
 }
 ```
 
-### Adding the Listener
+## Adding the Listener
 
 Now add your Listener class to a new EventExecutor.
 
@@ -38,7 +36,7 @@ public class Example implements Listener {
 }
 ```
 
-### Listen to an event
+## Listen to an event
 
 After this you can listen to events by calling a method starting with "on" (i.e. onError is called when an error event occures).<br>
 In the parameters there should be a parameter that ends with "Event" (i.e. ErrorEvent is the class used for error events), Everything that ends in Event is an Event.
@@ -59,7 +57,7 @@ public class Example implements Listener {
 }
 ```
 
-## Calling new events
+# Calling new events
 
 To call an event start by creating a new EventExecutor, add some listeners and create a new Event object.
 
@@ -78,9 +76,9 @@ public class Example {
 }
 ```
 
-## Custom Events
+# Custom Events
 
-### Creating a custom listener
+## Creating a custom listener
 
 Create a new interface and extend Listener and create a default method with an empty body.
 
@@ -93,7 +91,7 @@ public interface TestListener extends Listener {
 
 ```
 
-### Creating a custom event
+## Creating a custom event
 
 Create a new class and extend Event. Now you will have a method called "execute".
 
@@ -126,7 +124,7 @@ public class TestEvent extends Event {
 }
 ```
 
-### Calling custom Event
+## Calling custom Event
 
 To call a custom event start by creating a new EventExecutor, add some listeners and create a new custom Event object.
 
@@ -145,15 +143,15 @@ public class Example {
 }
 ```
 
-## Current list of Events
+# Current list of Events
 
-### ErrorEvent
+## ErrorEvent
 - Called when an error occures.
 - Parameters: String message
 - Methods:
   - `public String getMessage() { return message; }`
 
-### ExceptionEvent
+## ExceptionEvent
 - Called when an exception occures.
 - Parameters: Exception e
 - Methods:
