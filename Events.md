@@ -138,7 +138,7 @@ public class Example {
 
         // Add listeners if they haven't been added
 
-        e.callEvent(new ErrorEvent("Test Error")); // Now we are calling a new ErrorEvent with the error string "Test Error"
+        e.callEvent(new TestEvent());
     }
 }
 ```
