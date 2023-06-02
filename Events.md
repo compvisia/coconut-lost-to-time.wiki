@@ -156,3 +156,16 @@ public class Example {
 - Parameters: Exception e
 - Methods:
   - `public Exception getException() { return e; }`
+
+# Default Listener
+
+If you do not want to implement all the default events, we have a class that can handle the events. Just make a `new DefaultListener()`.<br>
+You can enable and disable all or some of the events. All of them will be enabled by default.
+
+```java
+DefaultListener.isListening = false; // Disables all listeners
+
+DefaultListener.onError = false;     // Disables all ErrorEvents
+DefaultListener.onException = false; // Disables all ExceptionEvents
+DefaultListener.onWarning = false;   // Disables all WarningsEvents
+```
